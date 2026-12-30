@@ -1,0 +1,6 @@
+{
+  "name": "Smart Battery",
+  "description": "Offline-first universal Android battery optimizer, battery health doctor, fast charging monitor, and customizable full-screen charging animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

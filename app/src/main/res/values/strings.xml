@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Smart Battery</string>
+    <string name="tagline_offline">Offline-First Battery Intelligence</string>
+    <string name="widget_battery_label">Smart Battery</string>
+    <string name="widget_battery_description">Live offline battery level, temperature, and charging status.</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_animations">Animations</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="welcome_title">Smart Battery</string>
+    <string name="welcome_subtitle">Real-time battery diagnostics, smart charging monitor, heat alerts, and 10 full-screen charging animations — 100% offline with zero accounts.</string>
+    <string name="welcome_get_started">Get Started</string>
+    <string name="welcome_privacy_badge">Zero Cloud • Zero Login • On-Device Only</string>
+
+    <string name="action_smart_optimize">Smart Optimize</string>
+    <string name="action_battery_doctor">Battery Doctor</string>
+    <string name="action_fast_charging">Fast Charging Monitor</string>
+    <string name="action_charging_animation">Charging Animation</string>
+    <string name="action_battery_modes">Battery Modes</string>
+    <string name="action_battery_reports">Battery Reports</string>
+    <string name="action_icon_studio">Battery Icon Studio</string>
+    <string name="action_heat_protection">Heat Protection</string>
+    <string name="action_app_usage">App Usage Analyzer</string>
+    <string name="action_charging_assistant">Charging Assistant</string>
+
+    <string name="status_charging">Charging</string>
+    <string name="status_fast_charging">Fast Charging</string>
+    <string name="status_discharging">Discharging</string>
+    <string name="status_full">Fully Charged</string>
+    <string name="status_unavailable">N/A</string>
+
+    <string name="label_temperature">Temp</string>
+    <string name="label_voltage">Voltage</string>
+    <string name="label_current">Current</string>
+    <string name="label_power">Power</string>
+    <string name="label_health">Health</string>
+    <string name="label_source">Source</string>
+    <string name="label_eta">Est. Time</string>
+    <string name="label_cycles">Cycles</string>
+    <string name="label_capacity">Capacity</string>
+    <string name="label_offline_badge">OFFLINE</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_permissions">Permissions &amp; Access</string>
+    <string name="settings_clear_history">Clear Local History</string>
+    <string name="settings_bg_monitoring">Background Monitoring</string>
+    <string name="settings_heat_alert">Heat Alert Threshold</string>
+    <string name="settings_drain_alarm">Unusual Drain Alarm</string>
+    <string name="settings_charge_reminder">Charging Limit Reminder</string>
+    <string name="settings_about">About Smart Battery</string>
+    <string name="preview_badge">PREVIEW MODE</string>
+    <string name="tap_to_dismiss">Tap anywhere to dismiss</string>
+    <string name="back">Back</string>
+</resources>

@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Smart Battery</string>
+    <string name="tagline_offline">Intelligence Batterie Hors-Ligne</string>
+    <string name="widget_battery_label">Smart Battery</string>
+    <string name="widget_battery_description">Niveau de batterie, température et charge hors-ligne en direct.</string>
+
+    <string name="nav_dashboard">Accueil</string>
+    <string name="nav_monitor">Moniteur</string>
+    <string name="nav_animations">Animations</string>
+    <string name="nav_settings">Réglages</string>
+
+    <string name="welcome_title">Smart Battery</string>
+    <string name="welcome_subtitle">Diagnostic batterie en temps réel, moniteur de charge rapide, alertes chaleur et 8 animations AMOLED — 100 % hors-ligne.</string>
+    <string name="welcome_get_started">Commencer</string>
+    <string name="welcome_privacy_badge">Sans Cloud • Sans Compte • Local</string>
+
+    <string name="action_smart_optimize">Optimisation</string>
+    <string name="action_battery_doctor">Docteur Batterie</string>
+    <string name="action_fast_charging">Charge Rapide</string>
+    <string name="action_charging_animation">Animation Charge</string>
+    <string name="action_battery_modes">Modes Batterie</string>
+    <string name="action_battery_reports">Rapports</string>
+    <string name="action_icon_studio">Studio Icône</string>
+    <string name="action_heat_protection">Protection Chaleur</string>
+    <string name="action_app_usage">Usage des Apps</string>
+    <string name="action_charging_assistant">Assistant Charge</string>
+
+    <string name="status_charging">En charge</string>
+    <string name="status_fast_charging">Charge rapide</string>
+    <string name="status_discharging">Sur batterie</string>
+    <string name="status_full">Chargée</string>
+    <string name="status_unavailable">N/D</string>
+
+    <string name="label_temperature">Temp.</string>
+    <string name="label_voltage">Tension</string>
+    <string name="label_current">Courant</string>
+    <string name="label_power">Puissance</string>
+    <string name="label_health">Santé</string>
+    <string name="label_source">Source</string>
+    <string name="label_eta">Temps est.</string>
+    <string name="label_cycles">Cycles</string>
+    <string name="label_capacity">Capacité</string>
+    <string name="label_offline_badge">HORS-LIGNE</string>
+
+    <string name="settings_title">Réglages</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_permissions">Autorisations</string>
+    <string name="settings_clear_history">Effacer l\'historique</string>
+    <string name="settings_bg_monitoring">Suivi en arrière-plan</string>
+    <string name="settings_heat_alert">Seuil d\'alerte chaleur</string>
+    <string name="settings_drain_alarm">Alarme de décharge</string>
+    <string name="settings_charge_reminder">Rappel de charge</string>
+    <string name="settings_about">À propos</string>
+    <string name="preview_badge">MODE APERÇU</string>
+    <string name="tap_to_dismiss">Touchez pour fermer</string>
+    <string name="back">Retour</string>
+</resources>

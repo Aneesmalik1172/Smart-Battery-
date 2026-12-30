@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Smart Battery</string>
+    <string name="tagline_offline">ذكاء البطارية دون اتصال</string>
+    <string name="widget_battery_label">Smart Battery</string>
+    <string name="widget_battery_description">مستوى البطارية والحرارة وحالة الشحن مباشرة دون اتصال.</string>
+
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_monitor">المراقب</string>
+    <string name="nav_animations">الرسوم</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="welcome_title">Smart Battery</string>
+    <string name="welcome_subtitle">تشخيص البطارية لحظياً، مراقبة الشحن السريع، تنبيهات الحرارة، و8 رسوم شحن AMOLED — بدون إنترنت 100%.</string>
+    <string name="welcome_get_started">ابدأ الآن</string>
+    <string name="welcome_privacy_badge">بدون سحابة • بدون تسجيل • محلي فقط</string>
+
+    <string name="action_smart_optimize">تحسين ذكي</string>
+    <string name="action_battery_doctor">طبيب البطارية</string>
+    <string name="action_fast_charging">مراقب الشحن السريع</string>
+    <string name="action_charging_animation">رسوم الشحن</string>
+    <string name="action_battery_modes">أوضاع البطارية</string>
+    <string name="action_battery_reports">التقارير</string>
+    <string name="action_icon_studio">استوديو الأيقونات</string>
+    <string name="action_heat_protection">حماية الحرارة</string>
+    <string name="action_app_usage">تحليل الاستخدام</string>
+    <string name="action_charging_assistant">مساعد الشحن</string>
+
+    <string name="status_charging">جارٍ الشحن</string>
+    <string name="status_fast_charging">شحن سريع</string>
+    <string name="status_discharging">قيد الاستخدام</string>
+    <string name="status_full">مشحونة بالكامل</string>
+    <string name="status_unavailable">غير متاح</string>
+
+    <string name="label_temperature">الحرارة</string>
+    <string name="label_voltage">الجهد</string>
+    <string name="label_current">التيار</string>
+    <string name="label_power">القدرة</string>
+    <string name="label_health">الصحة</string>
+    <string name="label_source">المصدر</string>
+    <string name="label_eta">الوقت المتوقع</string>
+    <string name="label_cycles">الدورات</string>
+    <string name="label_capacity">السعة</string>
+    <string name="label_offline_badge">دون اتصال</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_permissions">الأذونات</string>
+    <string name="settings_clear_history">مسح السجل المحلي</string>
+    <string name="settings_bg_monitoring">المراقبة بالخلفية</string>
+    <string name="settings_heat_alert">حد تنبيه الحرارة</string>
+    <string name="settings_drain_alarm">إنذار الاستنزاف</string>
+    <string name="settings_charge_reminder">تذكير حد الشحن</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="preview_badge">وضع المعاينة</string>
+    <string name="tap_to_dismiss">اضغط في أي مكان للإغلاق</string>
+    <string name="back">رجوع</string>
+</resources>

@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Smart Battery</string>
+    <string name="tagline_offline">آف لائن بیٹری ذہانت</string>
+    <string name="widget_battery_label">Smart Battery</string>
+    <string name="widget_battery_description">لائیو آف لائن بیٹری لیول، درجہ حرارت اور چارجنگ اسٹیٹس۔</string>
+
+    <string name="nav_dashboard">ڈیش بورڈ</string>
+    <string name="nav_monitor">مانیٹر</string>
+    <string name="nav_animations">اینیمیشن</string>
+    <string name="nav_settings">سیٹنگز</string>
+
+    <string name="welcome_title">Smart Battery</string>
+    <string name="welcome_subtitle">لائیو بیٹری تشخیص، فاسٹ چارجنگ مانیٹر، ہیٹ الرٹس، اور 8 AMOLED چارجنگ اینیمیشنز — مکمل آف لائن۔</string>
+    <string name="welcome_get_started">شروع کریں</string>
+    <string name="welcome_privacy_badge">کوئی کلاؤڈ نہیں • کوئی لاگ ان نہیں • صرف ڈیوائس پر</string>
+
+    <string name="action_smart_optimize">اسمارٹ آپٹیمائز</string>
+    <string name="action_battery_doctor">بیٹری ڈاکٹر</string>
+    <string name="action_fast_charging">فاسٹ چارجنگ مانیٹر</string>
+    <string name="action_charging_animation">چارجنگ اینیمیشن</string>
+    <string name="action_battery_modes">بیٹری موڈز</string>
+    <string name="action_battery_reports">بیٹری رپورٹس</string>
+    <string name="action_icon_studio">آئیکن اسٹوڈیو</string>
+    <string name="action_heat_protection">ہیٹ پروٹیکشن</string>
+    <string name="action_app_usage">ایپ یوزیج تجزیہ</string>
+    <string name="action_charging_assistant">چارجنگ اسسٹنٹ</string>
+
+    <string name="status_charging">چارج ہو رہی ہے</string>
+    <string name="status_fast_charging">فاسٹ چارجنگ</string>
+    <string name="status_discharging">ڈسچارج ہو رہی ہے</string>
+    <string name="status_full">مکمل چارج</string>
+    <string name="status_unavailable">دستیاب نہیں</string>
+
+    <string name="label_temperature">درجہ حرارت</string>
+    <string name="label_voltage">وولٹیج</string>
+    <string name="label_current">کرنٹ</string>
+    <string name="label_power">پاور</string>
+    <string name="label_health">صحت</string>
+    <string name="label_source">ذریعہ</string>
+    <string name="label_eta">اندازاً وقت</string>
+    <string name="label_cycles">سائیکل</string>
+    <string name="label_capacity">گنجائش</string>
+    <string name="label_offline_badge">آف لائن</string>
+
+    <string name="settings_title">سیٹنگز</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_permissions">اجازت نامے</string>
+    <string name="settings_clear_history">لوکل ہسٹری صاف کریں</string>
+    <string name="settings_bg_monitoring">بیک گراؤنڈ مانیٹرنگ</string>
+    <string name="settings_heat_alert">ہیٹ الرٹ حد</string>
+    <string name="settings_drain_alarm">غیر معمولی ڈرین الارم</string>
+    <string name="settings_charge_reminder">چارجنگ حد یاد دہانی</string>
+    <string name="settings_about">Smart Battery کے بارے میں</string>
+    <string name="preview_badge">پری ویو موڈ</string>
+    <string name="tap_to_dismiss">بند کرنے کے لیے کہیں بھی ٹیپ کریں</string>
+    <string name="back">واپس</string>
+</resources>
